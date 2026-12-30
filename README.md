@@ -17,7 +17,7 @@ I am a Master's student in Information Engineering at the Technical University o
 
 At SAP HANA Cloud, I work on Kubernetes-based mitigation tooling. In my research, I focus on natural language processing and data-efficient language model training, including work with the BabyLM setting.
 
-I am looking for **Summer 2027 internships in AI, machine learning, or NLP research**, especially in the United States. I am a German and US citizen, authorised to work in the US without sponsorship, and open to relocation.
+I am a German and US citizen, authorised to work in the US without sponsorship, and open to relocation.
 
 ## Featured work
 
@@ -48,7 +48,6 @@ I am looking for **Summer 2027 internships in AI, machine learning, or NLP resea
 - Studying for an M.Sc. in Information Engineering at TUM, expected September 2028
 - Building and operating cloud infrastructure as a working student at SAP HANA Cloud
 - Exploring data-efficient NLP, language model evaluation, and ML systems
-- Looking for Summer 2027 AI, ML, and NLP research internships
 
 <div align="center">
 
