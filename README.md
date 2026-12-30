@@ -17,8 +17,6 @@ I am a Master's student in Information Engineering at the Technical University o
 
 At SAP HANA Cloud, I work on Kubernetes-based mitigation tooling. In my research, I focus on natural language processing and data-efficient language model training, including work with the BabyLM setting.
 
-I am a German and US citizen, authorised to work in the US without sponsorship, and open to relocation.
-
 ## Featured work
 
 | Project | What it is |
@@ -51,6 +49,6 @@ I am a German and US citizen, authorised to work in the US without sponsorship, 
 
 <div align="center">
 
-**Heilbronn, Germany · Open to relocation · German and English native**
+**Heilbronn, Germany · German and English native**
 
 </div>
